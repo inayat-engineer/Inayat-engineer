@@ -1,4 +1,4 @@
-# Hi, I'm Inayat Ali Shar 👋
+# Hi, I'm Inayat Ali  👋
 
 **Python Developer & Systems Engineer**  
 Computer Systems Engineering Student @ MUET, Jamshoro
@@ -13,7 +13,7 @@ Computer Systems Engineering Student @ MUET, Jamshoro
 ---
 
 ### 🚀 Currently
-- 📚 6th Semester — Computer Systems Engineering @ MUET
+- 📚 7th Semester — Computer Systems Engineering @ MUET
 - 🎓 Enrolled in 6-month ML/DL Program (BBSHRRDB × MUET, Govt. of Sindh)
 - 🔍 Open to internships & junior roles
 
