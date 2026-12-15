@@ -57,10 +57,10 @@ A science lab in the browser, for students whose schools don't have one. Seven t
 
 | Where | What | When |
 |:--|:--|:--|
-| **Catch_VR**, MUET AR/VR Lab | Ambassador Intern | 2026 |
-| **Indus Tech** | Full-Stack Intern | 2026 |
-| **Smart Trainers** | Python Intern | Jan – Feb 2026 |
-| **ML/DL Program**, BBSHRRDB × MUET, Govt. of Sindh | 6 months, completed | 2026 |
+| **Catch_VR**, MUET AR/VR Lab | Ambassador Intern | 2026 – Present |
+| **Indus Tech** | Full-Stack Intern | 2026, completed |
+| **Smart Trainers** | Python Intern | Jan – Feb 2026, completed |
+| **ML/DL Program**, BBSHRRDB × MUET, Govt. of Sindh | 6-month training | 2026, completed |
 | **MUET, Jamshoro** | B.E. Computer Systems Engineering, 8th semester | Graduating 2027 |
 
 Certificates: NVIDIA Generative AI Explained (2026), IEEE Computer Society AI Essentials (2025)
