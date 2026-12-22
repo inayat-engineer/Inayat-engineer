@@ -8,7 +8,7 @@
 
 I'm in my 8th and final semester of Computer Systems Engineering at MUET, and an ambassador intern at Catch_VR, the university's AR/VR lab. I recently completed a 6-month government-backed program in machine learning and deep learning.
 
-**I'm open to internships and junior roles in Python development, security and AI/ML.**
+**I'm open to internships and junior roles in Python development, security and AI/ML, and I take freelance work: website security audits and AI support chatbots.**
 
 ## Selected work
 
@@ -43,6 +43,27 @@ A science lab in the browser, for students whose schools don't have one. Seven t
 </tr>
 </table>
 
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://websecaudit.vercel.app"><img src="assets/websec-audit.webp" width="100%" alt="websec-audit: a B grade scan result with a medium finding, evidence and fix snippets for Nginx, Apache, Vercel, Express and Cloudflare" /></a>
+<h3>websec-audit</h3>
+<p>Paste a URL, get a graded security report with evidence and copy-paste fixes per server, as a PDF a client can read. Next to it: a full manual pentest of OWASP Juice Shop with 15 findings scored in CVSS 3.1, three of them paths to admin, each with a reproducible proof of concept.</p>
+<p><code>Python</code> <code>OWASP</code> <code>CVSS 3.1</code> <code>Vercel</code></p>
+<p><a href="https://websecaudit.vercel.app"><b>Scan a site</b></a> &nbsp;·&nbsp; <a href="https://websecaudit.vercel.app/pentest">Pentest report</a> &nbsp;·&nbsp; <a href="https://github.com/inayat-engineer/websec-audit">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://askdesk-ai.vercel.app/demo"><img src="assets/askdesk.webp" width="100%" alt="AskDesk on a demo clinic website: the assistant says it does not know and offers a contact form" /></a>
+<h3>AskDesk</h3>
+<p>A support assistant any business can add with one line of code. It answers only from their own FAQ, cites the source, and when it doesn't know it collects the visitor's details instead of guessing. The owner's dashboard lists every question it couldn't answer.</p>
+<p><code>JavaScript</code> <code>Postgres</code> <code>BM25</code> <code>LLM optional</code> <code>Vercel</code></p>
+<p><a href="https://askdesk-ai.vercel.app/demo"><b>Try the demo</b></a> &nbsp;·&nbsp; <a href="https://askdesk-ai.vercel.app/admin?bot=cedar-smile#demo">Dashboard</a> &nbsp;·&nbsp; <a href="https://github.com/inayat-engineer/askdesk">Code</a></p>
+</td>
+</tr>
+</table>
+
 ### More projects
 
 | Project | What it does | Built with |
@@ -70,5 +91,5 @@ Certificates: NVIDIA Generative AI Explained (2026), IEEE Computer Society AI Es
 - **Languages:** Python, TypeScript, JavaScript, SQL, C++, Dart
 - **Web and 3D:** React, FastAPI, Flask, three.js, WebXR, Flutter
 - **AI and data:** PyTorch, TensorFlow, Pandas, NumPy, Ollama
-- **Security:** Wireshark, Zeek, Sigma, packet analysis
+- **Security:** OWASP Top 10, web pentesting, CVSS 3.1, manual testing with PoC scripts, Wireshark, Zeek, Sigma
 - **Infrastructure:** Docker, Linux, Git, MySQL, Postgres, DuckDB, Vercel
