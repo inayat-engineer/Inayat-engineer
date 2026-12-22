@@ -45,6 +45,18 @@ A science lab in the browser, for students whose schools don't have one. Seven t
 
 <br/>
 
+<a href="https://wiretale.vercel.app"><img src="assets/wiretale.webp" width="100%" alt="Wiretale: a map of an office network with red lines where an intruder moved from machine to machine and out to the internet" /></a>
+
+### Wiretale
+
+Open a packet capture and watch the attack replay. I wrote the packet parser from scratch. It finds port scans, ARP spoofing, reverse shells, data hidden in DNS and Windows attacks like DCSync, and shows the packets that prove each one. I compared it with Zeek on 40 real captures: every DNS query and every Windows attack action matched. It runs in the browser, so the capture is never uploaded.
+
+`JavaScript` `TCP/IP` `MITRE ATT&CK` `Zeek` `Vercel`
+
+[**Watch the replay**](https://wiretale.vercel.app) &nbsp;·&nbsp; [Code](https://github.com/inayat-engineer/wiretale)
+
+<br/>
+
 <table>
 <tr>
 <td width="50%" valign="top">
