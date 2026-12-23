@@ -6,7 +6,7 @@
   <a href="mailto:inayatalishar.786@gmail.com"><b>Email</b></a>
 </p>
 
-I'm in my 8th and final semester of Computer Systems Engineering at MUET, and an ambassador intern at Catch_VR, the university's AR/VR lab. I recently completed a 6-month government-backed program in machine learning and deep learning.
+I'm in my 8th and final semester of Computer Systems Engineering at MUET, with a CEH ethical hacking certificate. I've completed three internships (AR/VR at Catch_VR, full-stack at Indus Tech, Python at Smart Trainers) and a 6-month government-backed program in machine learning and deep learning.
 
 **I'm open to internships and junior roles in Python development, security and AI/ML, and I take freelance work: website security audits and AI support chatbots.**
 
@@ -90,18 +90,18 @@ Open a packet capture and watch the attack replay. I wrote the packet parser fro
 
 | Where | What | When |
 |:--|:--|:--|
-| **Catch_VR**, MUET AR/VR Lab | Ambassador Intern | 2026 – Present |
+| **Catch_VR**, MUET AR/VR Lab | Ambassador Intern | Oct – Nov 2026, completed |
 | **Indus Tech** | Full-Stack Intern | 2026, completed |
 | **Smart Trainers** | Python Intern | Jan – Feb 2026, completed |
 | **ML/DL Program**, BBSHRRDB × MUET, Govt. of Sindh | 6-month training | 2026, completed |
 | **MUET, Jamshoro** | B.E. Computer Systems Engineering, 8th semester | Graduating 2027 |
 
-Certificates: NVIDIA Generative AI Explained (2026), IEEE Computer Society AI Essentials (2025)
+Certificates: CEH Ethical Hacking (UrduCourses, 2026), NVIDIA Generative AI Explained (2026), IEEE Computer Society AI Essentials (2025), Digital Dream Dynamo AI Training (2025)
 
 ## Toolbox
 
 - **Languages:** Python, TypeScript, JavaScript, SQL, C++, Dart
 - **Web and 3D:** React, FastAPI, Flask, three.js, WebXR, Flutter
 - **AI and data:** PyTorch, TensorFlow, Pandas, NumPy, Ollama
-- **Security:** OWASP Top 10, web pentesting, CVSS 3.1, manual testing with PoC scripts, Wireshark, Zeek, Sigma
+- **Security:** CEH certified, OWASP Top 10, web pentesting, CVSS 3.1, manual testing with PoC scripts, Wireshark, Zeek, Sigma
 - **Infrastructure:** Docker, Linux, Git, MySQL, Postgres, DuckDB, Vercel
